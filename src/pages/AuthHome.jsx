@@ -65,6 +65,7 @@ export const AuthHome = () => {
       await signInWithGoogle()
     } catch (err) {
       toast.error(err.message || 'Google sign-in failed')
+    } finally {
       setGoogleLoading(false)
     }
   }
